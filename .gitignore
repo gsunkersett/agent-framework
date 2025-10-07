@@ -1,0 +1,59 @@
+# .gitignore for a .NET / C# project
+
+# Build outputs
+bin/
+obj/
+out/
+
+# Visual Studio files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider
+.idea/
+*.sln.iml
+
+# Visual Studio Code
+.vscode/
+
+# NuGet
+*.nupkg
+packages/
+.nuget/
+
+# Runtime files
+*.runtimeconfig.json
+*.deps.json
+apphost
+
+# Test results
+TestResults/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary / backup files
+*.tmp
+*~
+*.bak
+
+# Secret/env files
+.env
+.env.local
+secrets.json
+
+# Misc
+*.userprefs
+
+# Ignore local launch/debug profiles
+launchSettings.json
+
+# Ignore generated editorconfig from build
+**/*.GeneratedMSBuildEditorConfig.editorconfig
