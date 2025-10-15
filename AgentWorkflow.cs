@@ -63,7 +63,7 @@ public static class AgentWorkflow
 
         AIAgent workflowAgent = await workflow.AsAgentAsync();
 
-        AgentRunResponse workflowResponse = await workflowAgent.RunAsync("Write a short story of Ethan Hunt");
+        AgentRunResponse workflowResponse = await workflowAgent.RunAsync("Write a short story about Aliens visiting Earth");
 
         foreach (var message in workflowResponse.Messages)
         {

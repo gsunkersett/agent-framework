@@ -1,4 +1,4 @@
 ﻿using System;
 
-await AgentWorkflow.RunStoryWorkflow();
-//await ImagesWithAgent.RunImageWorkflow();
+//await AgentWorkflow.RunStoryWorkflow();
+await ImagesWithAgent.RunImageWorkflow();

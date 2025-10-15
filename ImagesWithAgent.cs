@@ -65,10 +65,11 @@ public static class ImagesWithAgent
 
         Microsoft.Extensions.AI.ChatMessage message = new(ChatRole.User, [
             new TextContent("What do you see in this image?"),
-            new UriContent("https://images.unsplash.com/photo-1738724350709-af0c40ef3e39?q=80&w=2787&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D", "image/jpeg"),
+            //new UriContent("https://images.unsplash.com/photo-1738724350709-af0c40ef3e39?q=80&w=2787&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D", "image/jpeg"),
+            new UriContent("https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1000w,f_auto,q_auto:best/rockcms/2025-10/251010-Portland-protest-1-aa-1146-7eb1c4.jpg", "image/jpeg"),
         ]);
 
-
+        Console.WriteLine("Sending message to Image Describer agent...");
         AgentRunResponse agentResponse = await imageDescriber.RunAsync(message);    
         Console.WriteLine(agentResponse.Text);
     }
